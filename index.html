@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Blezzy Grace Mosquera</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+        
+        <style>
+                
+                .btn-group .btn{
+                	border: none;
+                    box-shadow: none;
+                    font-family: bodoni;
+                }
+                #navbar .btn.active {
+                  background-color: #9b7fc7;
+                  color: white;
+                }
+
+                #navbar .btn:hover {
+                  background-color: #bda1e0;
+                  color: white;
+                }
+                body{
+                	background-color: #bb9dd4;
+                }
+                .navbar-brand{
+                	color: #6e547d;
+                }
+                .low-op{
+                	color: #736181;
+                    margin-top: -1%;
+                }
+                .profile {
+                    width:150px;
+                    height:150px;
+                	object-fit: cover;
+                }
+                .custom-caption {
+                  left: 50% !important;
+                  right: auto !important;
+                  transform: translateX(-50%);
+                  width: auto;
+                  display: inline-block;
+                }
+
+                .music {
+                	background-color: #9c72ad;
+                    color: white;
+                }
+                .food{
+                	margin-top: -5%;
+                    color: #7b3fc1; 
+  					font-weight: bold;
+  					text-shadow: 1px 1px 2px rgba(0,0,0,0.15);
+  					letter-spacing: 1px;
+                    background-color: #e6d4ff;
+  					display: inline-block;
+  					padding: 6px 14px;
+  					border-radius: 12px;
+                    font-family: Black Mango;
+                    
+                }
+                .card{
+                        background-color: #c1a6d8;
+                        object-fit: cover;
+                }
+                .card-text {
+                  		overflow-wrap: break-word;
+                }
+                .emoji-radio input {
+                  display: none; /* hide the radio buttons */
+                }
+
+                .emoji-radio span {
+                  font-size: 2rem;
+                  cursor: pointer;
+                  transition: transform 0.2s, box-shadow 0.2s;
+                  padding: 0.2rem;
+                  border-radius: 50%;
+                }
+
+                .emoji-radio input:checked + span {
+                  transform: scale(1.4);
+                  box-shadow: 0 0 10px #564162; 
+                }
+
+                .emoji-radio span:hover {
+                  transform: scale(1.3);
+                }
+                .feedback-box{
+                	background-color: #c7b9d0; 
+  					color: #333;               
+                    border: 2px solid #c7b9d0; 
+                    border-radius: 0.5rem;     
+                    padding: 0.75rem;   
+                }
+                
+          </style>
+</head>
+        
+        
+<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="100" tabindex="0">
+<nav class="navbar navbar-expand-lg navbar-dark" style="background: #c7addb;">
+    <div class="container">
+      <a class="navbar-brand" href="#">❀˚ ༘♡ ⋆｡˚ ˚</a>
+      <div class="btn-group" id="navbar">
+        <a href="#profile" class="btn">Profile</a>
+        <a href="#hobbies" class="btn">Hobbies</a>
+        <a href="#family" class="btn">Family Members</a>
+        <a href="#favorites" class="btn">Favorites</a>
+        <a href="#sports" class="btn">Sports</a>
+        <a href="#feedback" class="btn">Feedback Form</a>
+      </div>
+    </div>
+  </nav>
+        <!-- PROFILE-->
+       <section id="profile" class="container my-5">
+  <div class="d-flex align-items-center">
+    <img src="profile2.jpg" class="profile rounded-circle me-3" alt="Profile Picture">
+    <div>
+      <h2 class="mb-1">Blezzy Grace Mosquera</h2>
+      <div class="mt-2">
+        <span class="badge rounded-pill me-1 mb-1" style="background-color:#f5ebf9; color:#333;">Music</span>
+        <span class="badge rounded-pill me-1 mb-1" style="background-color:#e3c8ef; color:#333;">Books</span>
+        <span class="badge rounded-pill me-1 mb-1" style="background-color:#cf9fe3; color:#333;">Golden hour</span>
+        <span class="badge rounded-pill me-1 mb-1" style="background-color:#bf81da; color:#333;">Concert</span>
+        <span class="badge rounded-pill me-1 mb-1" style="background-color:#ad5dd0; color:#333;">Purple & Pink</span>
+        <span class="badge rounded-pill me-1 mb-1" style="background-color:#9c55bb; color:#333;">Movies/Tv Series</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+        <!-- HOBBIES -->
+
+        <section id="hobbies" class="container my-5">
+  <h3 class="food text-center mb-4">⭐ Hobbies</h3>
+  <div class="row">
+    <div class="col-md-6">
+      <div class="d-flex align-items-start mb-3">
+        <img src="hobby-music.jpg" class="rounded-circle me-3" width="50" height="50" alt="Music">
+        <div>
+          <h6 class="mb-1">🎧 Listening to music</h6>
+          <p class="mb-0 text-muted">Listening and jamming to indie and acoustic music.</p>
+        </div>
+      </div>
+      <div class="d-flex align-items-start mb-3">
+        <img src="hobby-phone.jpg" class="rounded-circle me-3" width="50" height="50" alt="Phone">
+        <div>
+          <h6 class="mb-1">📱 Doomscrolling</h6>
+          <p class="mb-0 text-muted">Scrolling through social media platforms.</p>
+        </div>
+      </div>
+      <div class="d-flex align-items-start mb-3">
+        <img src="hobby-photography.jpg" class="rounded-circle me-3" width="50" height="50" alt="Photography">
+        <div>
+          <h6 class="mb-1">📸 Photography</h6>
+          <p class="mb-0 text-muted">Capturing sunsets and street life.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="d-flex align-items-start mb-3">
+        <img src="hobby-reading.jpg" class="rounded-circle me-3" width="50" height="50" alt="Reading">
+        <div>
+          <h6 class="mb-1">📚 Reading</h6>
+          <p class="mb-0 text-muted">Mystery novels and fantasy adventures.</p>
+        </div>
+      </div>
+      <div class="d-flex align-items-start mb-3">
+        <img src="hobby-writing.jpg" class="rounded-circle me-3" width="50" height="50" alt="Writing">
+        <div>
+          <h6 class="mb-1">✍🏽 Writing</h6>
+          <p class="mb-0 text-muted">Expressing emotions through literature.</p>
+        </div>
+      </div>
+      <div class="d-flex align-items-start mb-3">
+        <img src="hobby-movie.jpg" class="rounded-circle me-3" width="50" height="50" alt="Movies">
+        <div>
+          <h6 class="mb-1">🎥 Watching movies</h6>
+          <p class="mb-0 text-muted">Exploring different genres and stories.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+        
+        <!--FAM MEM -->
+			<section id="family" class="container my-5 instagram-family text-start">
+  <h3 class="food text-center mb-4">👨‍👩‍👧‍👦 My Family</h3>
+
+  <div id="familyCarousel" class="carousel slide" data-bs-ride="carousel" style="max-width: 350px; margin: auto;">
+    <div class="carousel-inner rounded shadow-lg">
+
+      <div class="carousel-item active">
+        <img src="fam3.jpg" class="d-block mx-auto" alt="Family Photo 1" style="width: 100%; height: 350px; object-fit: cover; border: 4px solid #fff; border-radius: 20px;">
+        <div class="carousel-caption custom-caption bg-dark bg-opacity-50 rounded p-2"><p>Me, Mama, Kale, Papa💕</p></div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="fam1.jpg" class="d-block mx-auto" alt="Family Photo 2" style="width: 100%; height: 350px; object-fit: cover; border: 4px solid #fff; border-radius: 20px;">
+        <div class="carousel-caption custom-caption bg-dark bg-opacity-50 rounded p-2"><p>Church day🤍</p></div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="fam2.jpg" class="d-block mx-auto" alt="Family Photo 3" style="width: 100%; height: 350px; object-fit: cover; border: 4px solid #fff; border-radius: 20px;">
+        <div class="carousel-caption custom-caption bg-dark bg-opacity-50 rounded p-2"><p>Polaroid Love w lola and ninang???</p></div>
+      </div>
+            <div class="carousel-item">
+        <img src="cousin.jpg" class="d-block mx-auto" alt="Family Photo 3" style="width: 100%; height: 350px; object-fit: cover; border: 4px solid #fff; border-radius: 20px;">
+        <div class="carousel-caption custom-caption bg-dark bg-opacity-50 rounded p-2"><p>Cousin day!💛</p></div>
+      </div>
+            <div class="carousel-item">
+        <img src="brother.jpg" class="d-block mx-auto" alt="Family Photo 3" style="width: 100%; height: 350px; object-fit: cover; border: 4px solid #fff; border-radius: 20px;">
+        <div class="carousel-caption custom-caption bg-dark bg-opacity-50 rounded p-2"><p>Lil bro🤝</p></div>
+      </div>
+            <div class="carousel-item">
+        <img src="lolo.jpg" class="d-block mx-auto" alt="Family Photo 3" style="width: 100%; height: 350px; object-fit: cover; border: 4px solid #fff; border-radius: 20px;">
+        <div class="carousel-caption custom-caption bg-dark bg-opacity-50 rounded p-2"><p>Lolo's day🥳</p></div>
+      </div>
+            <div class="carousel-item">
+        <img src="fam by choice.jpg" class="d-block mx-auto" alt="Family Photo 3" style="width: 100%; height: 350px; object-fit: cover; border: 4px solid #fff; border-radius: 20px;">
+        <div class="carousel-caption custom-caption bg-dark bg-opacity-50 rounded p-2"><p>My family by choice🧡</p></div>
+      </div>
+            
+    </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#familyCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#familyCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+  </div>
+</section>
+
+        
+        
+
+<!-- FAVORITES-->        
+   <section id="favorites" class="container my-5">
+  <h3 class="food text-center mb-4">🏆 My favorites</h3>
+  <div class="row row-cols-1 row-cols-md-3 gx-4 gy-2">
+    
+    <div class="col">
+      <div class="card">
+        <img src="tiktok.jpg.jpg" class="card-img-top p-2" alt="TikTok">
+        <div class="card-body">
+          <h5 class="card-title">Watching TikTok</h5>
+          <p class="card-text">I love that it has short and entertaining videos.</p>
+          <span class="badge rounded-pill px-3 py-2" 
+                style="background-color:#ffb6f1; color:#333;">
+            Entertainment
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card">
+        <img src="bitchxrichS2.jpg" class="card-img-top p-2" alt="Fave movie">
+        <div class="card-body">
+          <h5 class="card-title">BitchxRich S2</h5>
+          <p class="card-text">I love this series. Super intense!</p>
+          <span class="badge rounded-pill px-3 py-2" 
+                style="background-color:#ffb6f1; color:#333;">
+            Movie
+          </span>
+        </div>
+      </div>
+    </div>
+          <div class="col">
+      <div class="card">
+        <img src="boss baby.jpg" class="card-img-top p-2" alt="Fave movie">
+        <div class="card-body">
+          <h5 class="card-title">Boss baby</h5>
+          <p class="card-text">This is just fun to watch.</p>
+          <span class="badge rounded-pill px-3 py-2" 
+                style="background-color:#ffb6f1; color:#333;">Movie</span>
+        </div>
+      </div>
+    </div>
+          <div class="col">
+      <div class="card">
+        <img src="young sheldon.jpg" class="card-img-top p-2" alt="Fave movie">
+        <div class="card-body">
+          <h5 class="card-title">Young Sheldon</h5>
+          <p class="card-text">I enjoyed this so much, Sheldon is very entertaining haha.</p>
+          <span class="badge rounded-pill px-3 py-2" 
+                style="background-color:#ffb6f1; color:#333;">Movie</span>
+        </div>
+      </div>
+    </div>
+          <div class="col">
+      <div class="card">
+        <img src="cars2.jpg" class="card-img-top p-2" alt="Racing cars">
+        <div class="card-body">
+          <h5 class="card-title">Cool cars!</h5>
+          <p class="card-text">Do I have to say anything??</p>
+          <span class="badge rounded-pill px-3 py-2" 
+                style="background-color:#ffb6f1; color:#333;">Personal</span>
+        </div>
+      </div>
+    </div>
+
+          <div class="col">
+      <div class="card">
+        <img src="burger.jpg" class="card-img-top p-2" alt="Burger">
+        <div class="card-body">
+          <h5 class="card-title">Chicken burger</h5>
+          <p class="card-text">Yummm!</p>
+          <span class="badge rounded-pill px-3 py-2" 
+                style="background-color:#ffb6f1; color:#333;">Food</span>
+        </div>
+      </div>
+    </div>
+          <div class="col">
+      <div class="card">
+        <img src="coffee.jpg" class="card-img-top p-2" alt="Coffee">
+        <div class="card-body">
+          <h5 class="card-title">Coffee</h5>
+          <p class="card-text">The aroma itself speaks to my soul, what can I do?</p>
+          <span class="badge rounded-pill px-3 py-2" 
+                style="background-color:#ffb6f1; color:#333;">Drink</span>
+        </div>
+      </div>
+    </div>
+          <div class="col">
+      <div class="card">
+        <img src="Chicken adobo sa gata.jpg" class="card-img-top p-2" alt="Adobo sa gata">
+        <div class="card-body">
+          <h5 class="card-title">Chicken Adobo sa Gata</h5>
+          <p class="card-text">Adobo is masarap, but this is my holy grail!</p>
+          <span class="badge rounded-pill px-3 py-2" 
+                style="background-color:#ffb6f1; color:#333;">Food</span>
+        </div>
+      </div>
+    </div>
+          
+          <div class="col">
+      <div class="card">
+        <img src="cozy aftrenoon under a tree.jpg" class="card-img-top p-2" alt="Cozy afternoon under a tree">
+        <div class="card-body">
+          <h5 class="card-title">Cozy afternoon under a tree</h5>
+          <p class="card-text">This is just so relaxing and soul-cleansing. I am all for it!</p>
+          <span class="badge rounded-pill px-3 py-2" 
+                style="background-color:#ffb6f1; color:#333;">Personal</span>
+        </div>
+      </div>
+    </div>
+          <div class="col">
+      <div class="card">
+        <img src="dogs.jpg" class="card-img-top p-2" alt="A dog">
+        <div class="card-body">
+          <h5 class="card-title">Dogs</h5>
+          <p class="card-text">They are just an angel in the body of a dog.</p>
+          <span class="badge rounded-pill px-3 py-2" 
+                style="background-color:#ffb6f1; color:#333;">Personal</span>
+        </div>
+      </div>
+    </div>
+          <div class="col">
+      <div class="card">
+        <img src="gloomy days2.jpg" class="card-img-top p-2" alt="Gloomy street">
+        <div class="card-body">
+          <h5 class="card-title">Gloomy weather</h5>
+          <p class="card-text">I don't know, it's comforting</p>
+          <span class="badge rounded-pill px-3 py-2" 
+                style="background-color:#ffb6f1; color:#333;">Personal</span>
+        </div>
+      </div>
+    </div>
+          <div class="col">
+      <div class="card">
+        <img src="Flowery scent.jpg" class="card-img-top p-2" alt="Perfume">
+        <div class="card-body">
+          <h5 class="card-title">Flowery scent perfume</h5>
+          <p class="card-text">Smells like heaven!</p>
+          <span class="badge rounded-pill px-3 py-2" 
+                style="background-color:#ffb6f1; color:#333;">Personal</span>
+        </div>
+      </div>
+    </div>
+          <div class="col">
+      <div class="card">
+        <img src="golden hour.jpg" class="card-img-top p-2" alt="sunset">
+        <div class="card-body">
+          <h5 class="card-title">The Golden hour</h5>
+          <p class="card-text">The best part of the day.</p>
+          <span class="badge rounded-pill px-3 py-2" 
+                style="background-color:#ffb6f1; color:#333;">Personal</span>
+        </div>
+      </div>
+    </div>
+          <div class="col">
+      <div class="card">
+        <img src="ice cream.jpg" class="card-img-top p-2" alt="ice cream">
+        <div class="card-body">
+          <h5 class="card-title">Ice Cream</h5>
+          <p class="card-text">Another comforting thing. Thanks, G!</p>
+          <span class="badge rounded-pill px-3 py-2" 
+                style="background-color:#ffb6f1; color:#333;">Food</span>
+        </div>
+      </div>
+    </div>
+          <div class="col">
+      <div class="card">
+        <img src="maleficent.jpg" class="card-img-top p-2" alt="Maleficent">
+        <div class="card-body">
+          <h5 class="card-title">Maleficent</h5>
+          <p class="card-text">Starting ti think twice abt the antagonist.</p>
+          <span class="badge rounded-pill px-3 py-2" 
+                style="background-color:#ffb6f1; color:#333;">Movie</span>
+        </div>
+      </div>
+    </div>
+          
+          <div class="col">
+      <div class="card">
+        <img src="Kaldereta.jpg" class="card-img-top p-2" alt="Kaldereta">
+        <div class="card-body">
+          <h5 class="card-title">Kaldereta</h5>
+          <p class="card-text">Another yummy cuisine.</p>
+          <span class="badge rounded-pill px-3 py-2" 
+                style="background-color:#ffb6f1; color:#333;">Food</span>
+        </div>
+      </div>
+    </div>
+          <div class="col">
+      <div class="card">
+        <img src="pink and purple2.jpg" class="card-img-top p-2" alt="pink and purple combo">
+        <div class="card-body">
+          <h5 class="card-title">Pink and Purple</h5>
+          <p class="card-text">Soft and very pleasing in the eyes. 1B/10</p>
+          <span class="badge rounded-pill px-3 py-2" 
+                style="background-color:#ffb6f1; color:#333;">Personal</span>
+        </div>
+      </div>
+    </div>
+          <div class="col">
+      <div class="card">
+        <img src="tangled.jpg" class="card-img-top p-2" alt="tangled">
+        <div class="card-body">
+          <h5 class="card-title">Tangled</h5>
+          <p class="card-text">I really like this movie and the movie tracks are on fire!</p>
+          <span class="badge rounded-pill px-3 py-2" 
+                style="background-color:#ffb6f1; color:#333;">Food</span>
+        </div>
+      </div>
+    </div>
+          <div class="col">
+      <div class="card">
+        <img src="windy days.jpg" class="card-img-top p-2" alt="Windy">
+        <div class="card-body">
+          <h5 class="card-title">Windy weather</h5>
+          <p class="card-text">Gloomy and a windy day is a COMBO!</p>
+          <span class="badge rounded-pill px-3 py-2" 
+                style="background-color:#ffb6f1; color:#333;">Food</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section> 
+        
+        <!--SPORTS -->
+<section id="sports" class="container my-5">
+  <h3 class="food text-center mb-4">🚴‍♀️ Sports</h3>
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+    
+    <div class="col">
+      <div class="card mx-auto" style="width: 25rem;">
+        <img src="walking.jpg" class="card-img-top w-100" alt="Walking">
+        <div class="card-body">
+          <h5 class="card-title">Walking</h5>
+          <p class="card-text">Makes me feel free while enjoying my music.</p>
+          <div class="progress" style="height: 6px; background-color:#eee;">
+            <div class="progress-bar" role="progressbar" 
+                 style="width: 100%; background-color:#876799;" 
+                 aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card mx-auto" style="width: 25rem;">
+        <img src="cycling.jpg" class="card-img-top w-100" alt="Cycling">
+        <div class="card-body">
+          <h5 class="card-title">Cycling</h5>
+          <p class="card-text">I'll make it at 95 since I can't ride a single bicycle</p>
+          <div class="progress" style="height: 6px; background-color:#eee;">
+            <div class="progress-bar" role="progressbar" 
+                 style="width: 95%; background-color:#876799;" 
+                 aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+        <section id="feedback" class="container my-5">
+  <h3 class="food text-center mb-4">💬 Feedback form</h3>
+
+  <div class="card mb-4 shadow-sm">
+    <div class="card-body text-center">
+      <h5 class="card-title mb-3">How was your experience visiting my profile?</h5>
+      <form>
+        <div class="mb-3 d-flex justify-content-center gap-3">
+
+          <label class="emoji-radio">
+            <input type="radio" name="satisfaction" value="very_happy">
+            <span>😄</span>
+          </label>
+
+          <label class="emoji-radio">
+            <input type="radio" name="satisfaction" value="happy">
+            <span>🙂</span>
+          </label>
+
+          <label class="emoji-radio">
+            <input type="radio" name="satisfaction" value="neutral">
+            <span>😐</span>
+          </label>
+
+          <label class="emoji-radio">
+            <input type="radio" name="satisfaction" value="sad">
+            <span>🙁</span>
+          </label>
+
+          <label class="emoji-radio">
+            <input type="radio" name="satisfaction" value="very_sad">
+            <span>😢</span>
+          </label>
+
+        </div>
+        <button type="submit" class="btn btn-primary mt-3">Submit</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="card shadow-sm">
+    <div class="card-body">
+      <h5 class="card-title mb-3 text-center">Do you have any suggestions or feedback?</h5>
+      <form>
+        <div class="mb-3">
+          <textarea class="form-control feedback-box" rows="4" placeholder="Write your suggestions or feedback here..."></textarea>
+        </div>
+        <div class="d-flex justify-content-center">
+          <button type="submit" class="btn btn-success">Send Feedback</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+</section>
+</body>
+</html>
